@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@utility container {
+  @apply px-4 lg:px-8 mx-auto
+}
+@theme {
+  --color-yl : #F0B71F;
+  --color-or : #E03609;
+  --background-image-greetings: url('/bg.png')
+}
+
+.btn-primary{
+  @apply bg-linear-to-br from-yl to-or px-5 py-2.5 rounded-md duration-300 hover:bg-linear-to-bl cursor-pointer
+}
