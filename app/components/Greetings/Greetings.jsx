@@ -4,27 +4,27 @@ import Image from 'next/image'
 import React from 'react'
 import ShapeB from '../Shape/ShapeB'
 import HRB from '../Shape/HRB'
-
+          
 const orbitron = Orbitron({ subsets: ['latin'] })
 
 const Greetings = () => {
-    return (
-        <div>
+    return ( 
+        <div>              
             <div className="container relative px-0.5">
 
                 <div className="relative overflow-hidden">
 
-                    <Image
+                    <Image             
                         src="/bg.png"
-                        alt="Cybernetic Background"
+                        alt="Cybernetic Background"          
                         fill
                         priority
-                        quality={100}
+                        quality={100}            
                         className="object-cover"
                     />
                     <div className="absolute inset-0 bg-black/40"></div>
 
-                    <div className="relative z-10">
+                    <div className="relative z-10">           
                         <div className="flex px-10 py-20">
                             <div className="w-7/12">
                                 <h4 className={`${orbitron.className} text-5xl font-bold mb-10`}>
